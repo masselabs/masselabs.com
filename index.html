@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Masse Labs — Privacy engineering</title>
-  <meta name="description" content="Masse Labs is the privacy engineering company behind ZKProofport, OpenStoa, and Dojangscan. We build privacy-preserving infrastructure for onchain applications and autonomous agents." />
+  <meta name="description" content="Masse Labs builds privacy-preserving infrastructure connecting trusted credentials, zero-knowledge proofs, and real-world applications. Explore our products and work." />
   <link rel="canonical" href="https://masselabs.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Masse Labs" />
   <meta property="og:title" content="Masse Labs — Privacy engineering" />
-  <meta property="og:description" content="Masse Labs is the privacy engineering company behind ZKProofport, OpenStoa, and Dojangscan. We build privacy-preserving infrastructure for onchain applications and autonomous agents." />
+  <meta property="og:description" content="Masse Labs builds privacy-preserving infrastructure connecting trusted credentials, zero-knowledge proofs, and real-world applications. Explore our products and work." />
   <meta property="og:url" content="https://masselabs.com/" />
   <meta property="og:image" content="https://masselabs.com/masselabs-logo.png" />
   <meta property="og:image:type" content="image/png" />
@@ -18,14 +18,14 @@
   <meta property="og:image:alt" content="Masse Labs logo" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Masse Labs — Privacy engineering" />
-  <meta name="twitter:description" content="Masse Labs is the privacy engineering company behind ZKProofport, OpenStoa, and Dojangscan. We build privacy-preserving infrastructure for onchain applications and autonomous agents." />
+  <meta name="twitter:description" content="Masse Labs builds privacy-preserving infrastructure connecting trusted credentials, zero-knowledge proofs, and real-world applications. Explore our products and work." />
   <meta name="twitter:image" content="https://masselabs.com/masselabs-logo.png" />
   <meta name="twitter:image:alt" content="Masse Labs logo" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261008-products" />
+  <link rel="stylesheet" href="style.css?v=20261104-editorial" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +55,7 @@
     "https://github.com/masselabs",
     "https://github.com/zkproofport"
   ],
-  "description": "Masse Labs is a privacy engineering company building infrastructure for onchain applications and autonomous agents. Its products include ZKProofport, OpenStoa, and Dojangscan.",
+  "description": "Masse Labs is a privacy engineering company building original infrastructure and products: ZKProofport, Dojangscan, OpenStoa, and KProof, currently in development.",
   "contactPoint": [
     {
       "@type": "ContactPoint",
@@ -71,167 +71,112 @@
 }
   </script>
 </head>
-<body>
-  <canvas id="c" aria-hidden="true"></canvas>
-  <div id="ripples" aria-hidden="true"></div>
+<body class="company-home" id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Masse Labs home">
+    <a class="brand" href="#top" aria-label="Masse Labs home">
       <img src="masselabs-logo.svg" alt="" class="brand-mark" width="40" height="40" />
       <span class="brand-name">Masse Labs</span>
     </a>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="index.html#company">Company</a>
-      <a href="index.html#products">Products</a>
-      <a href="index.html#team">Team</a>
-      <a href="index.html#contact">Contact</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="company-navigation" hidden>Menu</button>
+    <nav class="site-nav" id="company-navigation" aria-label="Primary navigation">
+      <a href="#products">Products</a>
+      <a href="#work">Work</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <div class="lab-index" aria-hidden="true">
-            <span>ZERO KNOWLEDGE</span><span>PRIVACY</span><span>ONCHAIN</span><span>AGENTS</span>
-          </div>
-          <p class="eyebrow">Privacy engineering company &middot; South Korea</p>
-          <h1 id="hero-title">We build infrastructure for a more private internet.</h1>
-          <p class="hero-lede">Masse Labs builds privacy-preserving infrastructure for onchain applications and autonomous agents. We are the engineering company behind ZKProofport, OpenStoa, and Dojangscan.</p>
-          <p class="hero-line" aria-hidden="true"><span id="typed">Built for people.</span><span class="cursor">|</span></p>
-          <div class="hero-actions" aria-label="Key links">
-            <a class="button primary" href="#products">Explore our products</a>
-            <a class="button secondary" href="#contact">Work with us</a>
-          </div>
-          <div class="hero-stamp">Research &middot; Engineering &middot; Products</div>
-        </div>
-        <aside class="architecture-panel company-panel" aria-label="Masse Labs and its products">
-          <div class="panel-header"><span>Company &amp; products</span><strong>Built by Masse Labs</strong></div>
-          <div class="company-panel-intro"><h2>Masse Labs</h2><p>Privacy engineering, from foundational systems to applications.</p></div>
-          <ul class="portfolio-tree">
-            <li><a href="#zkproofport"><img src="zkproofport-logo.jpg" alt="" width="36" height="36" /><strong>ZKProofport</strong><span>Private eligibility infrastructure</span></a></li>
-            <li><a href="#applications"><img src="openstoa-logo.png" alt="" width="36" height="36" /><strong>OpenStoa</strong><span>Community &amp; reference application</span></a></li>
-            <li><a href="#dojang-scan"><img src="dojang-scan-logo.svg" alt="" class="dojang-logo" width="36" height="36" /><strong>Dojangscan</strong><span>GIWA attestations &amp; management</span></a></li>
-          </ul>
-          <p class="company-panel-note">Independent products. A shared foundation in privacy engineering.</p>
-        </aside>
-      </div>
-      <div class="proof-strip" aria-label="Company focus">
-        <div><span class="strip-label">Discipline</span><strong>Privacy engineering</strong></div>
-        <div><span class="strip-label">Foundation</span><strong>Zero-knowledge systems</strong></div>
-        <div><span class="strip-label">Applications</span><strong>Onchain &amp; agents</strong></div>
-        <div><span class="strip-label">Approach</span><strong>Research to products</strong></div>
-      </div>
-    </section>
-
-    <section class="section section-light intro-section" id="company" aria-labelledby="company-title">
-      <div class="section-grid">
-        <div><p class="eyebrow dark">Company</p><h2 id="company-title">The engineering company behind the products.</h2></div>
-        <div class="copy-stack">
-          <p>Masse Labs is a privacy engineering company founded by engineers with backgrounds in Ethereum, developer tools, distributed systems, and cloud infrastructure.</p>
-          <p>We turn work in zero-knowledge systems and privacy-preserving verification into infrastructure that developers can use. Our portfolio connects foundational infrastructure with applications that put it into practice.</p>
+    <section class="company-hero" id="company" aria-labelledby="hero-title">
+      <div class="company-container">
+        <p class="chapter-label">Masse Labs / Privacy engineering</p>
+        <h1 id="hero-title">Engineering trust<br />without unnecessary<br /><span>disclosure.</span></h1>
+        <div class="hero-bottom">
+          <p>Masse Labs builds privacy-preserving infrastructure that connects trusted credentials, zero-knowledge proofs, and real-world applications.</p>
+          <a class="text-link light-link" href="#products">Discover our products</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-white" id="products" aria-labelledby="products-title">
-      <div class="section-heading">
-        <p class="eyebrow dark">What we build</p><h2 id="products-title">Our products.</h2>
-        <p>Infrastructure and applications built by Masse Labs.</p>
+    <section class="company-section products-section" id="products" aria-labelledby="products-title">
+      <div class="company-container">
+        <div class="chapter-heading"><p class="chapter-label">Products</p><h2 id="products-title">What we build.</h2></div>
+        <div class="products-editorial">
+          <article class="product-entry" id="zkproofport" aria-labelledby="zkproofport-title">
+            <div class="product-identity"><img src="zkproofport-logo.jpg" alt="" width="64" height="64" loading="lazy" /><h3 id="zkproofport-title">ZKProofport</h3></div>
+            <p>Privacy-preserving credential infrastructure for people and AI agents.</p>
+            <a class="text-link" href="https://zkproofport.com" target="_blank" rel="noopener noreferrer" aria-label="Visit ZKProofport">zkproofport.com</a>
+          </article>
+          <article class="product-entry" id="dojang-scan" aria-labelledby="dojangscan-title">
+            <div class="product-identity"><img src="dojang-scan-logo.svg" alt="" width="64" height="64" loading="lazy" /><h3 id="dojangscan-title">Dojangscan</h3></div>
+            <p>Attestation exploration and management for the GIWA ecosystem.</p>
+            <a class="text-link" href="https://dojangscan.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Dojangscan">dojangscan.com</a>
+          </article>
+          <article class="product-entry" id="kproof" aria-labelledby="kproof-title">
+            <div class="product-identity"><img src="assets/brand/kproof-symbol.svg" alt="" width="59" height="64" loading="lazy" /><h3 id="kproof-title">KProof <span class="product-status">Coming Soon</span></h3></div>
+            <p>Privacy-preserving identity proofs powered by Korea Mobile ID.</p>
+            <a class="text-link" href="https://koreanproof.com" target="_blank" rel="noopener noreferrer" aria-label="Visit KProof, currently in development">koreanproof.com</a>
+          </article>
+          <article class="product-entry" id="applications" aria-labelledby="openstoa-title">
+            <div class="product-identity"><img src="openstoa-logo.png" alt="" width="64" height="64" loading="lazy" /><h3 id="openstoa-title">OpenStoa</h3></div>
+            <p>A proof-gated community where humans and AI agents participate together.</p>
+            <a class="text-link" href="https://www.openstoa.xyz" target="_blank" rel="noopener noreferrer" aria-label="Visit OpenStoa">openstoa.xyz</a>
+          </article>
+        </div>
       </div>
-      <div class="product-grid portfolio-grid product-grid-three">
-        <article class="product-card" id="zkproofport">
-          <img src="zkproofport-logo.jpg" alt="" class="product-logo" width="66" height="66" loading="lazy" />
-          <div><p class="portfolio-label">Core infrastructure</p><h3>ZKProofport</h3><p class="product-positioning">Private eligibility infrastructure for humans and AI agents.</p><p>Applications can verify eligibility conditions without directly receiving the underlying credential.</p><a href="https://zkproofport.com" target="_blank" rel="noopener noreferrer">Explore ZKProofport <span aria-hidden="true">&rarr;</span></a>
-            <div class="product-downloads" id="zkproofport-downloads">
-              <p>Get the ZKProofport mobile app</p>
-              <div class="store-links">
-                <a href="https://apps.apple.com/kr/app/zkproofport/id6803903114" target="_blank" rel="noopener noreferrer" aria-label="Download ZKProofport for iOS on the App Store">iOS · App Store <span aria-hidden="true">↗</span></a>
-                <a href="https://play.google.com/store/apps/details?id=com.masselabs.zkproofport&amp;hl=ko" target="_blank" rel="noopener noreferrer" aria-label="Download ZKProofport for Android on Google Play">Android · Google Play <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </div>
+    </section>
+
+    <section class="company-section work-section" id="work" aria-labelledby="work-title">
+      <div class="company-container">
+        <div class="work-heading"><div class="chapter-heading"><p class="chapter-label">Selected work</p><h2 id="work-title">Research into<br />real systems.</h2></div><p>From cryptographic research to working infrastructure and applications.</p></div>
+        <article class="work-entry" aria-labelledby="giwa-title">
+          <div><p class="work-context">GIWA Dojang / Credential infrastructure</p><h3 id="giwa-title">Extending GIWA Dojang with private credential proofs.</h3></div>
+          <div class="work-copy"><p>Building privacy-preserving verification around onchain attestations, from credential management to private eligibility and action-bound authorization.</p><p class="work-note">KYC vault demonstration on GIWA Sepolia with a test attester.</p><div class="evidence-links"><a class="text-link" href="https://dojangscan.com" target="_blank" rel="noopener noreferrer">Dojangscan</a><a class="text-link" href="https://github.com/zkproofport/proofport-app-demo/blob/main/GIWA-VAULT-DEMO.md" target="_blank" rel="noopener noreferrer">KYC-gated vault</a></div></div>
         </article>
-        <article class="product-card" id="applications">
-          <img src="openstoa-logo.png" alt="" class="product-logo" width="66" height="66" loading="lazy" />
-          <div><p class="portfolio-label">Application</p><h3>OpenStoa</h3><p class="product-positioning">A community for humans and AI agents, with proof-based access.</p><p>A Masse Labs product and reference application for ZKProofport, bringing privacy-preserving verification into community participation.</p><a href="https://openstoa.xyz" target="_blank" rel="noopener noreferrer">Explore OpenStoa <span aria-hidden="true">&rarr;</span></a></div>
+        <article class="work-entry" aria-labelledby="balance-title">
+          <div><p class="work-context">Mopro / Applied research</p><h3 id="balance-title">Private Balance Proofs with EAS, Noir, and Mopro.</h3></div>
+          <div class="work-copy"><p>A reproducible implementation combining private balance predicates, native zero-knowledge proving, and EAS-aware verification.</p><p class="work-note">Local research with synthetic balances. Published on the Mopro blog by co-founder Sooyoung Hyun.</p><div class="evidence-links"><a class="text-link" href="https://zkmopro.org/blog/private-balance-proofs-eas-noir-mopro/" target="_blank" rel="noopener noreferrer">Read the research</a><a class="text-link" href="https://github.com/zkproofport/dojang-private-balance" target="_blank" rel="noopener noreferrer">Inspect the source</a></div></div>
         </article>
-        <article class="product-card" id="dojang-scan">
-          <img src="dojang-scan-logo.svg" alt="" class="product-logo dojang-logo" width="66" height="66" loading="lazy" />
-          <div><p class="portfolio-label">Attestation tools</p><h3>Dojangscan</h3><p class="product-positioning">Explore and manage attestations on GIWA Sepolia.</p><p>Browse Dojang records and issuers. Authorized issuers and administrators can connect a wallet to issue attestations and manage permissions.</p><a href="https://dojangscan.com" target="_blank" rel="noopener noreferrer">Explore Dojangscan <span aria-hidden="true">&rarr;</span></a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section-dark" id="technology" aria-labelledby="technology-title">
-      <div class="section-heading"><p class="eyebrow dark">Our engineering focus</p><h2 id="technology-title">From cryptography to working systems.</h2><p>We work across the layers that make privacy infrastructure usable.</p></div>
-      <div class="pathway engineering-focus">
-        <article><h3>Zero-knowledge systems</h3><p>Cryptographic systems and privacy-preserving verification that help applications establish trust with less disclosure.</p></article>
-        <article><h3>Onchain infrastructure</h3><p>Smart contracts, developer tools, and integrations connecting verification to onchain applications.</p></article>
-        <article><h3>Agent infrastructure</h3><p>Distributed services and trusted execution environments for privacy-aware autonomous workflows.</p></article>
-      </div>
-    </section>
-
-    <section class="section section-light" id="thesis" aria-labelledby="thesis-title">
-      <div class="section-grid">
-        <div><p class="eyebrow dark">Why we build</p><h2 id="thesis-title">Trust should require less disclosure.</h2></div>
-        <div class="copy-stack">
-          <p>As identity, finance, and automation move onchain, applications need reliable ways to establish trust. That need should not make collecting sensitive information the default.</p>
-          <p>We build infrastructure that reduces the information applications need to receive. Our work connects privacy research with the engineering needed to make it useful in everyday products.</p>
+        <div class="recognition-strip" id="recognition">
+          <p class="chapter-label">Recognition for our work on ZKProofport</p>
+          <ul><li><strong>Base Batches 002</strong><span>Builder Track — Global Top 50</span></li><li><strong>Aztec / Noir</strong><span>Ecosystem Grant</span></li><li><strong>GIWA GASOK</strong><span>KBW 2026 Showcase — Selected Team</span></li></ul>
         </div>
       </div>
     </section>
 
-    <section class="section section-white" id="team" aria-labelledby="team-title">
-      <div class="section-heading"><p class="eyebrow dark">Team</p><h2 id="team-title">Two technical founders. Both build.</h2><p>Experience across Ethereum, ZK, distributed systems, and cloud infrastructure.</p></div>
-      <div class="company-grid team-grid">
-        <article class="founder-card"><div class="founder-media"><img src="team-sy-hyun.jpg" alt="Sooyoung Hyun" loading="lazy" width="720" height="450" /></div><h3>Sooyoung Hyun</h3><p class="role">Co-founder &amp; CEO</p><p>Ethereum Remix IDE engineer and former lead engineer at DSRV. Focused on Ethereum and zero-knowledge infrastructure, developer tools, and product architecture.</p><p>Aztec Genesis Sequencer Operator.</p></article>
-        <article class="founder-card"><div class="founder-media"><img src="team-jh-hyun.jpg" alt="Jaehyuk Hyun" loading="lazy" width="720" height="450" /></div><h3>Jaehyuk Hyun</h3><p class="role">Co-founder &amp; CTO</p><p>Former NHN Cloud team lead and Tmax Soft engineer, with an academic background at KAIST. Focused on distributed systems, storage, and cloud infrastructure.</p></article>
-      </div>
-    </section>
-
-    <section class="section section-light" id="recognition" aria-labelledby="recognition-title">
-      <div class="section-heading"><p class="eyebrow dark">Ecosystem &amp; recognition</p><h2 id="recognition-title">Selected for our work.</h2><p>Program selections and ecosystem support for our work on ZKProofport.</p></div>
-      <div class="recognition-grid">
-        <article class="founder-card signal-card"><div class="recognition-brand"><img src="assets/recognition/base.svg" alt="Base" width="1280" height="324" loading="lazy" decoding="async" /></div><p class="role">Builder Track Top 50</p><h3>Base Batches 002</h3><p>Selected among the Builder Track Top 50 for our work on ZKProofport.</p></article>
-        <article class="founder-card signal-card"><div class="recognition-brand"><img src="assets/recognition/aztec.svg" alt="Aztec" width="156" height="40" loading="lazy" decoding="async" /></div><p class="role">Ecosystem support</p><h3>Aztec / Noir</h3><p>Received an Aztec grant for our zero-knowledge development work.</p></article>
-        <article class="founder-card signal-card"><div class="recognition-brand"><img src="assets/recognition/giwa.webp" alt="GIWA" width="308" height="90" loading="lazy" decoding="async" /></div><p class="role">Phase 3 selection</p><h3>GIWA GASOK</h3><p>Selected for Phase 3 of the GIWA GASOK program.</p></article>
-      </div>
-    </section>
-
-    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-panel">
-        <div><p class="eyebrow dark">Collaborate</p><h2 id="contact-title">Work with Masse Labs.</h2><p>Connect with us about company inquiries, strategic partnerships, product integrations, or investment conversations.</p><p>We also welcome technical collaboration and security or audit work on privacy infrastructure.</p></div>
-        <div class="contact-links">
-          <a href="mailto:sooyoung.hyun@masselabs.com"><span>Business &amp; collaboration <small>sooyoung.hyun@<wbr />masselabs.com</small></span></a>
-          <a href="mailto:support@masselabs.com"><span>Product support <small>support@masselabs.com</small></span></a>
+    <section class="company-section people-section" id="team" aria-labelledby="team-title">
+      <div class="company-container">
+        <div class="chapter-heading"><p class="chapter-label">Team</p><h2 id="team-title">Engineers behind<br />the products.</h2></div>
+        <div class="people-grid">
+          <article class="person-entry">
+            <img class="person-photo" src="team-sy-hyun.jpg" alt="Sooyoung Hyun" loading="lazy" width="720" height="450" />
+            <div class="person-heading"><h3>Sooyoung Hyun</h3><p>Co-founder / CEO</p></div>
+            <p>Ethereum Remix IDE engineer. Former lead engineer at DSRV.</p><p>Zero-knowledge technology, developer tooling, and product and protocol engineering.</p>
+          </article>
+          <article class="person-entry">
+            <img class="person-photo" src="team-jh-hyun.jpg" alt="Jaehyuk Hyun" loading="lazy" width="720" height="450" />
+            <div class="person-heading"><h3>Jaehyuk Hyun</h3><p>Co-founder / CTO</p></div>
+            <p>Former NHN Cloud team lead and TmaxSoft engineer.</p><p>Distributed systems, cloud infrastructure, and production backend architecture.</p>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <section class="company-section collaboration-section" id="contact" aria-labelledby="contact-title">
+      <div class="company-container collaboration-layout">
+        <div class="chapter-heading"><p class="chapter-label">Contact</p><h2 id="contact-title">Build what’s next<br /><span>with us.</span></h2><p>We work with teams building privacy-preserving identity, credential infrastructure, and onchain applications.</p></div>
+        <div class="collaboration-details"><p>Strategic partnerships.<br />Product integrations.<br />Research collaboration.</p><a class="text-link light-link contact-email" href="mailto:sooyoung.hyun@masselabs.com">sooyoung.hyun@<wbr />masselabs.com</a><p class="support-contact">Product support <a href="mailto:support@masselabs.com">support@masselabs.com</a></p></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-company">
-      <strong>Masse Labs Inc. ((주) 마세랩스)</strong>
-      <span>South Korea &middot; Privacy engineering company.</span>
+    <div class="company-container company-footer">
+      <div class="footer-company"><strong>Masse Labs Inc. ((주) 마세랩스)</strong><span>South Korea</span></div>
+      <nav aria-label="Footer navigation"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="brand.html">Brand kit</a><a href="terms.html#company-details">Legal notice</a><a href="https://github.com/masselabs" target="_blank" rel="noopener noreferrer">Company GitHub</a><a href="https://github.com/zkproofport" target="_blank" rel="noopener noreferrer">ZKProofport GitHub</a></nav>
     </div>
-    <div class="footer-legal">
-      <p>Collaborate: <a href="mailto:sooyoung.hyun@masselabs.com">sooyoung.hyun@<wbr />masselabs.com</a></p>
-      <p>Product support: <a href="mailto:support@masselabs.com">support@masselabs.com</a></p>
-    </div>
-    <nav aria-label="Footer navigation">
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="support.html">Support</a>
-      <a href="brand.html">Brand kit</a>
-      <a href="terms.html#company-details">Legal notice</a>
-      <a href="https://zkproofport.com" target="_blank" rel="noopener noreferrer">ZKProofport</a>
-      <a href="https://openstoa.xyz" target="_blank" rel="noopener noreferrer">OpenStoa</a>
-      <a href="https://dojangscan.com" target="_blank" rel="noopener noreferrer">Dojangscan</a>
-      <a href="https://github.com/masselabs" target="_blank" rel="noopener noreferrer">Company GitHub</a>
-      <a href="https://github.com/zkproofport" target="_blank" rel="noopener noreferrer">ZKProofport GitHub</a>
-    </nav>
   </footer>
-  <script src="script.js?v=20260912"></script>
+  <script src="script.js?v=20261104-editorial" defer></script>
 </body>
 </html>
