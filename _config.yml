@@ -1,0 +1,11 @@
+# Keep sources private on the legacy Pages branch while switching to Actions.
+exclude:
+  - content
+  - scripts
+  - templates
+  - tests
+  - node_modules
+  - package.json
+  - package-lock.json
+  - RESEARCH.md
+  - assets/recognition/README.md

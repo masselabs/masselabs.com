@@ -516,7 +516,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 .company-home .light-link:hover { color: var(--gold); }
 .hero-bottom > a { flex-shrink: 0; }
 .company-section { padding-block: 96px; }
-.chapter-heading h2 { margin-top: 20px; font-size: clamp(2.6rem, 4vw, 3.6rem); line-height: 1.1; letter-spacing: -.055em; font-weight: 600; }
+.chapter-heading :is(h1, h2) { margin-top: 20px; font-size: clamp(2.6rem, 4vw, 3.6rem); line-height: 1.1; letter-spacing: -.055em; font-weight: 600; }
 .products-editorial { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 72px; margin-top: 48px; }
 .product-entry { display: flex; flex-direction: column; align-items: start; border-top: 1px solid var(--line); padding-block: 32px; }
 .product-identity { display: flex; align-items: center; gap: 24px; min-height: 64px; }
@@ -574,7 +574,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
   .hero-bottom { flex-direction: column; align-items: start; gap: 24px; margin-top: 32px; }
   .hero-bottom p { font-size: 1.05rem; }
   .company-section { padding-block: 64px; }
-  .chapter-heading h2 { font-size: clamp(2.25rem, 8vw, 3rem); }
+  .chapter-heading :is(h1, h2) { font-size: clamp(2.25rem, 8vw, 3rem); }
   .products-editorial, .people-grid, .collaboration-layout { grid-template-columns: 1fr; }
   .products-editorial { margin-top: 32px; }
   .product-entry { padding-block: 28px; }

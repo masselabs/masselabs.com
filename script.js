@@ -26,9 +26,10 @@
     const link = event.target.closest('a');
     if (!link) return;
     setOpen(false);
-    // Move keyboard focus to the destination before hiding the mobile link.
-    const target = document.querySelector(link.hash);
-    if (mobile.matches && target) {
+    if (!mobile.matches || !link.hash || link.origin !== location.origin ||
+        link.pathname !== location.pathname || link.search !== location.search) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (target) {
       target.setAttribute('tabindex', '-1');
       target.focus({ preventScroll: true });
     }
