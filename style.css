@@ -517,12 +517,12 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 .hero-bottom > a { flex-shrink: 0; }
 .company-section { padding-block: 96px; }
 .chapter-heading :is(h1, h2) { margin-top: 20px; font-size: clamp(2.6rem, 4vw, 3.6rem); line-height: 1.1; letter-spacing: -.055em; font-weight: 600; }
-.products-editorial { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 72px; margin-top: 48px; }
+.products-editorial { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(24px, 3.5vw, 48px); margin-top: 48px; }
 .product-entry { display: flex; flex-direction: column; align-items: start; border-top: 1px solid var(--line); padding-block: 32px; }
-.product-identity { display: flex; align-items: center; gap: 24px; min-height: 64px; }
+.product-identity { display: flex; align-items: center; gap: 20px; }
 .product-identity img { width: 64px; height: 64px; object-fit: contain; flex-shrink: 0; }
-.product-identity h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: 1.75rem; letter-spacing: -.04em; font-weight: 600; }
-.product-entry > p { margin-block: 24px 20px; max-width: 36ch; color: var(--muted); font-size: 1.06rem; line-height: 1.7; }
+.product-identity h3 { font-size: 1.75rem; letter-spacing: -.04em; font-weight: 600; }
+.product-entry > p { margin-block: 24px 20px; color: var(--muted); font-size: 1.06rem; line-height: 1.7; text-wrap: balance; }
 .product-entry > a { margin-top: auto; }
 .recognition-section { padding-block: 48px; background: var(--surface-2); }
 .recognition-logo { display: flex; align-items: center; height: 32px; margin-bottom: 20px; }
@@ -553,12 +553,15 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 .company-home .site-footer nav a { font-size: .75rem; font-weight: 500; }
 @media (max-width: 920px) {
   .company-home .site-header { flex-direction: row; align-items: center; gap: 20px; padding: 16px 40px; }
-  .products-editorial { column-gap: 40px; }
   .collaboration-layout { gap: 40px; }
   .people-grid { gap: 32px; }
-  .product-identity { gap: 16px; }
-  .product-identity h3 { font-size: 1.5rem; }
   .company-home .contact-email { font-size: .9rem; }
+}
+@media (min-width: 641px) and (max-width: 920px) {
+  .product-identity { flex-direction: column; align-items: start; gap: 16px; }
+  .product-identity img { width: 52px; height: 52px; }
+  .product-identity h3 { font-size: 1.5rem; }
+  .product-entry > p { margin-top: 16px; font-size: 1rem; }
 }
 @media (max-width: 640px) {
   .company-container { width: calc(100% - 40px); }
@@ -578,6 +581,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
   .products-editorial, .people-grid, .collaboration-layout { grid-template-columns: 1fr; }
   .products-editorial { margin-top: 32px; }
   .product-entry { padding-block: 28px; }
+  .product-identity { gap: 16px; }
   .product-identity h3 { font-size: 1.65rem; }
   .product-entry > p { max-width: 40ch; font-size: 1rem; margin-block: 20px 14px; }
   .recognition-strip ul { grid-template-columns: 1fr; gap: 32px; }
