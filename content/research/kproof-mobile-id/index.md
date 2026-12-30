@@ -42,6 +42,8 @@ sequenceDiagram
     K-->>P: Signed import request
     P->>I: Request credential
     I-->>P: Encrypted response after consent
+    P->>K: Wrapped content key
+    K-->>P: Key re-encrypted to the one-time public key
     P->>K: Credential ID and issuer DID
     K-->>P: Signed status statement
     S->>K: Conditions and scope
@@ -54,7 +56,7 @@ sequenceDiagram
     S->>S: Check request and verify proof
 ```
 
-For each import, the phone generates a one-time RSA-2048 key pair. The KProof server signs a request containing the public key. The official Mobile ID app encrypts its response to that key. KProof decrypts the response on the phone, checks that it answers the original request, and discards the private key at the end of the import.
+For each import, the phone generates a one-time RSA-2048 key pair. The KProof server signs a request containing the public key. The official Mobile ID app encrypts its response and wraps the content key for the KProof server. The app sends only that wrapped key to the server, which re-encrypts it to the phone's one-time public key. KProof then decrypts the response on the phone and checks that it answers the original request. The encrypted credential itself is never sent to the server. The one-time private key is discarded at the end of the import.
 
 KProof protects stored credentials with Keychain on iOS and with Keystore and AES-GCM on Android. Each approval prompts the user to authenticate through the operating system before the app reads the credential again.
 
@@ -251,6 +253,7 @@ These 680 tests cover software behavior. They do not represent 680 interactions 
 | Participant | Information processed |
 |---|---|
 | KProof app | Original credential, signed entries, phone identity result, and circuit inputs |
+| KProof server (import) | Signed import request, one-time public key, and wrapped content key |
 | Status service | Credential ID, issuer DID, and credential status |
 | Phone identity service | Personal data required for verification, including temporarily processed CI |
 | Relay | Proof request, response status, proof, and public inputs |
@@ -297,11 +300,12 @@ These experiments exercise the public circuits and verifiers. Importing an ID fr
 
 ## 9. Open questions
 
-Two design choices let services verify the same proof across environments. The circuit computes eligibility over the bytes the issuer signed, and the web and EVM verifiers consume the same proof format. Four questions remain for further work.
+Two design choices let services verify the same proof across environments. The circuit computes eligibility over the bytes the issuer signed, and the web and EVM verifiers consume the same proof format. Five questions remain for further work.
 
 - **Credential updates.** How quickly can a verifier reflect issuer key changes, suspended credentials, and changes of address while reducing what the status service learns about a holder’s activity?
 - **Mobile performance.** How do first-run and repeated proving times and peak memory vary across iOS and Android devices for the same circuit?
 - **Repeat participation.** How should services assign scopes and derive identifiers to detect repeat claims within one service while limiting linkage between services?
 - **Interoperability.** How much of the request and verification interface can other national ID systems share if each issuer retains its own signature format and update rules?
+- **Proof system migration.** How can the circuits, mobile prover, and verifiers move to a new proof system while services keep the same request and verification interface?
 
 The [public repository](https://github.com/masselabs/kproof) includes the app, circuits, mobile proving library, SDK, and demo. The public code is available under the MIT license. The server implementation for Mobile ID integration and request relay is maintained in a separate private repository.
